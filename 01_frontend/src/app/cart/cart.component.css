@@ -1,0 +1,12 @@
+.cart-item:hover {
+  background-color: #f9f9f9;
+  transition: background-color 0.3s ease;
+}
+
+.cart-summary {
+  font-weight: 600;
+}
+
+.btn-link.text-danger {
+  font-size: 0.9rem;
+}

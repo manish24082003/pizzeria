@@ -1,0 +1,95 @@
+<div class="container sticky-top">
+  <!-- nav.component.html -->
+  <nav class="navbar bg-dark text-white py-2 rounded">
+    <div
+      class="container-fluid d-flex justify-content-between align-items-center flex-wrap"
+    >
+      <!-- Left: Brand + Logo -->
+      <div class="d-flex align-items-center me-3">
+        <span class="h5 mb-0 me-2 text-white" routerLink="/home">Pizzeria</span>
+        <img
+          src="assets/PizzeriaLogo.png"
+          alt="Logo"
+          class="img-fluid"
+          style="width: 40px; height: 40px"
+        />
+      </div>
+
+      <!-- Center: Nav Links (shown on sm and up) -->
+      <ul
+        class="nav justify-content-center flex-nowrap mx-auto d-none d-sm-flex"
+      >
+        <li class="nav-item">
+          <a
+            class="nav-link text-light px-3"
+            routerLink="/order"
+            routerLinkActive="active-link"
+            [routerLinkActiveOptions]="{ exact: true }"
+          >
+            Order Pizza
+          </a>
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link text-light px-3"
+            routerLink="/build"
+            routerLinkActive="active-link"
+            [routerLinkActiveOptions]="{ exact: true }"
+          >
+            Build Ur Pizza
+          </a>
+        </li>
+      </ul>
+
+      <!-- Dropdown (shown on xs only) -->
+      <div class="dropdown d-flex d-sm-none mx-auto">
+        <button
+          class="btn btn-outline-light dropdown-toggle"
+          type="button"
+          id="navDropdown"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+        <ul
+          class="dropdown-menu dropdown-menu-dark text-center"
+          aria-labelledby="navDropdown"
+        >
+          <li>
+            <a
+              class="dropdown-item"
+              routerLink="/order"
+              routerLinkActive="active-link"
+              [routerLinkActiveOptions]="{ exact: true }"
+            >
+              Order Pizza
+            </a>
+          </li>
+          <li>
+            <a
+              class="dropdown-item"
+              routerLink="/build"
+              routerLinkActive="active-link"
+              [routerLinkActiveOptions]="{ exact: true }"
+            >
+              Build Ur Pizza
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right: Shopping Cart -->
+      <div class="d-flex align-items-center ms-auto">
+        <button
+          class="btn btn-warning d-flex align-items-center"
+          routerLink="/cart"
+        >
+          <i class="bi bi-cart3 me-1"></i> Shopping cart
+        </button>
+      </div>
+    </div>
+  </nav>
+</div>
+
+<router-outlet></router-outlet>

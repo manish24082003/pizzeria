@@ -1,0 +1,9 @@
+/* home.component.css */
+h2,
+h4 {
+  color: #333;
+}
+
+p {
+  line-height: 1.6;
+}

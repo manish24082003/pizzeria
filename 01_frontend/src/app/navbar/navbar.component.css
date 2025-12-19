@@ -1,0 +1,12 @@
+/* nav.component.css */
+.nav-link {
+  font-weight: 500;
+}
+
+img {
+  object-fit: contain;
+}
+.active-link {
+  color: yellow !important;
+  font-weight: bold;
+}
